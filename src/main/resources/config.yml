@@ -1,0 +1,42 @@
+# الأمر اللي بيتنفذ من الكونسول لما اللاعب يضغط كليك يمين بالعصاية.
+# %player% = اسم اللاعب ، %amount% = الرقم (1000 / 2000 ...)
+# الافتراضي مناسب لـ GriefPrevention (بيزوّد Claim Blocks).
+# لو بتستخدم بلجن تاني غيّر الأمر.
+redeem-command: "acb %player% %amount%"
+
+gui-title: "Claim Blocks Shop"
+
+# price = السعر بعملات OREO Coin
+# item-model = شكل العصاية من الريسورس باك (اتركه فاضي لو عايز شكل العصاية العادي)
+# color = لون الاسم: اسم لون (green, aqua, red, gold, light_purple ...) أو hex زي #FF8800
+products:
+  claim100:
+    amount: 100
+    item-model: "landclaim:claim_100"
+    color: "green"
+    price: 1
+    slot: 11
+  claim1000:
+    amount: 1000
+    item-model: "landclaim:claim_1000"
+    color: "aqua"
+    price: 10
+    slot: 12
+  claim2000:
+    amount: 2000
+    item-model: "landclaim:claim_2000"
+    color: "yellow"
+    price: 20
+    slot: 13
+  claim5000:
+    amount: 5000
+    item-model: "landclaim:claim_5000"
+    color: "light_purple"
+    price: 50
+    slot: 14
+  claim10000:
+    amount: 10000
+    item-model: "landclaim:claim_10000"
+    color: "red"
+    price: 100
+    slot: 15

@@ -1,0 +1,24 @@
+name: LandClaimShop
+version: 1.0.0
+main: com.oriacraft.landclaimshop.LandClaimShop
+api-version: '26.2'
+description: Shop that sells Claim Blocks blaze rods for OREO Coins
+author: ORIA Craft
+depend: [OREOCoin]
+
+commands:
+  landshop:
+    description: Open the Claim Blocks shop
+    usage: /landshop
+    aliases: [lcshop]
+    permission: landclaimshop.use
+  landshopreload:
+    description: Reload the shop config
+    usage: /landshopreload
+    permission: landclaimshop.admin
+
+permissions:
+  landclaimshop.use:
+    default: true
+  landclaimshop.admin:
+    default: op
